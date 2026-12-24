@@ -4,7 +4,5 @@ metadata:
   name: {{ .Release.Name }}-configmap
 data:
   myvalue: "Hello World"
-  value_from_values: {{ .Values.fruit }}
-  value_from_chart: {{ .Chart.Name }}
-  value_from_subchart: {{ .Subcharts.sample.Values.fruit }}
-  files: {{ .Files.Get "files/next.txt" }}
+  drink: {{ quote .Values.favorite.drink }}
+  food: {{ quote .Values.favorite.food }}
