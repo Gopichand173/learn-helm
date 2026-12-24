@@ -8,6 +8,6 @@ data:
   food: {{ .Values.favorite.food | upper | quote }}
   drink1: {{ .Values.favorite.food | default "brue" | quote }}
   anno:
-    {{ (lookup "v1" "Namespace" "" "kube-system").metadata.annotations }}
+    {{ (lookup "v1" "Namespace" "" "").metadata.annotations }}
 
 
