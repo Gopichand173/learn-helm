@@ -5,4 +5,4 @@ metadata:
 data:
   myvalue: "Hello World"
   drink: {{ quote .Values.favorite.drink }}
-  food: {{ quote .Values.favorite.food }}
+  food: {{ quote .Values.favorite.food | upper | quote }}
